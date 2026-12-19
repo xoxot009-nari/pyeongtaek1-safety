@@ -1,21 +1,14 @@
 // =====================================================================
 //  Firebase 설정 파일  (SAFETY FIRST · 평택동부고속화도로 1공구)
-//
-//  ▶ Firebase 화면에서 복사한 내용 중 { 부터 } 까지를
-//    아래 { } 자리에 통째로 붙여 넣으세요.
-//
-//  예) window.FIREBASE_CONFIG = {
-//        apiKey: "AIza....",
-//        authDomain: "pyeongtaek-safety.firebaseapp.com",
-//        projectId: "pyeongtaek-safety",
-//        storageBucket: "pyeongtaek-safety.firebasestorage.app",
-//        messagingSenderId: "1234567890",
-//        appId: "1:1234567890:web:abcdef"
-//      };
-//
-//  비어 있으면 '시험 모드'(이 기기에만 저장)로 돌아가요.
+//  Firebase 프로젝트: pyeongtaek1-safety
+//  비우면 '시험 모드'(이 기기에만 저장)로 돌아가요.
 // =====================================================================
 
 window.FIREBASE_CONFIG = {
-
+  apiKey: "AIzaSyD4wAL37RkqtP5m4BuBqmSDKbs07P0ankE",
+  authDomain: "pyeongtaek1-safety.firebaseapp.com",
+  projectId: "pyeongtaek1-safety",
+  storageBucket: "pyeongtaek1-safety.firebasestorage.app",
+  messagingSenderId: "593447941879",
+  appId: "1:593447941879:web:690a54b859af11135c85f2"
 };
